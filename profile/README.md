@@ -8,32 +8,18 @@
 
 ### 🧪 Hakkımızda | About Us
 
-🇹🇷 Emre Hub, **Emre Demir**'e ait grubun ana merkezidir. Burası test ve denemelerin yapıldığı özel bir laboratuvardır: yeni fikirler burada denenir, kodlar burada test edilir, projeler burada şekillenir.
+🇹🇷 Emre Hub, **Emre Demir**'in laboratuvarı. Yeni fikirleri burada deniyor, kodları burada test ediyor, projeleri burada şekillendiriyoruz.
 
-🇬🇧 Emre Hub is the main hub of the group founded by **Emre Demir**. It's a private lab for tests and experiments: new ideas are tried here, code is tested here, and projects take shape here.
-
-### 🔬 Neler Yapıyoruz? | What We Do
-
-- 💡 Yeni fikirleri ve teknolojileri deniyoruz | Experimenting with new ideas & technologies
-- 🌐 Web projeleri geliştiriyoruz | Building web projects
-- 🤖 GitHub Actions ile otomasyonlar kuruyoruz | Setting up automations with GitHub Actions
-- 🖥️ Sunucu ve sistemler üzerinde çalışıyoruz | Working on servers & systems
-
-### 🧰 Teknolojiler | Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,nodejs,python,dotnet,postgres,mongodb,linux,docker,githubactions&theme=dark&perline=12" />
-
-</div>
+🇬🇧 Emre Hub is **Emre Demir**'s lab. We try new ideas, test code and shape projects here.
 
 ### 👤 Kurucu | Founder
 
 <div align="center">
 
 <a href="https://github.com/Emrefb06"><img src="https://img.shields.io/badge/Emre_Demir-0f2a4a?style=for-the-badge&logo=github&logoColor=58a6ff" /></a>
-<a href="mailto:emre.demir.0655@gmail.com"><img src="https://img.shields.io/badge/Gmail-0f2a4a?style=for-the-badge&logo=gmail&logoColor=58a6ff" /></a>
-<a href="https://linkedin.com/in/-emre-demir-"><img src="https://img.shields.io/badge/LinkedIn-0f2a4a?style=for-the-badge&logo=linkedin&logoColor=58a6ff" /></a>
+<a href="https://emredemir.studio"><img src="https://img.shields.io/badge/Website-0f2a4a?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" /></a>
+<a href="mailto:emre.demir0655@gmail.com"><img src="https://img.shields.io/badge/Gmail-0f2a4a?style=for-the-badge&logo=gmail&logoColor=58a6ff" /></a>
+<a href="https://www.linkedin.com/in/emredemirfb/"><img src="https://img.shields.io/badge/LinkedIn-0f2a4a?style=for-the-badge&logo=linkedin&logoColor=58a6ff" /></a>
 <img src="https://komarev.com/ghpvc/?username=E-mre-Hub&label=Views&color=1f6feb&style=for-the-badge" />
 
 <br/><br/>
